@@ -25,3 +25,13 @@ Raspberry Pi's are **currently not supported**. sorry :(
 ### If you're using a "normal computer"
 ... is also a good solution but it's much more expensive and will need a lot more energy.
 This is **currently not supported**. sorry :(
+
+## Dependencies:
+* python3
+* sqlite3
+* curl
+* htop
+* rsync
+* smartmontools
+* samba and samba-common
+* cpufrequtils
