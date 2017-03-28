@@ -1,0 +1,35 @@
+### Was ist fertig (Module)?
+
+* diskchecker
+* autorecycle
+
+### Was ist fertig, aber noch nicht implementiert?
+
+* spacegrabber → bedarf Überarbeitung in libary.py, wenn Speichergröße 0G, dann Hardwaredefekt oder Festplatte leer
+* Integration Speicheranzeige in HTML → via python template oder doch django?
+* dbase.py benötigt dringend eine Überarbeitung
+
+### Was ist gerade in Entwicklung?
+
+* Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘?
+* Erkenne, wenn eine Festplatte ersetzt wurde (anhand UUID)
+* Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
+* How to update? Update-Server oder via git?
+* Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell)
+
+### Zukünftige Funktionen
+
+* Bei Fehlfunktion oder Festplattenwarnung oder -ausfall E-Mail an Falko
+* Setup – Crontab ANpassung
+
+### kleines Schmierblatt:
+
+* Argumente für index.php:
+  * 1 = Backup durchgeführt → Später Anzahl geänderte Dateien
+  * 2 = Backup durchführen?
+  * 3 = Letztes Freemind update
+  * 4 = letztes OS update
+  * 5 = Speicherplatz SD und HDD (erst später, zweite get variable)
+* Klärung, wie oft Backup auf BPI
+* Snapshots mit Snapper doch sinnvoll, bzw. Snapper ungeeignet für Weboberfläche?!
+* Banana Pi: was tun, wenn Server nicht erreichbar ist?
