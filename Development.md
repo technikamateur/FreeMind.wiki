@@ -33,3 +33,4 @@
 * Klärung, wie oft Backup auf BPI
 * Snapshots mit Snapper doch sinnvoll, bzw. Snapper ungeeignet für Weboberfläche?!
 * Banana Pi: was tun, wenn Server nicht erreichbar ist?
+* Wenn ein Fehler beim Abruf von Daten auftritt, weil Daten nicht geschrieben (Backup durchführen odern nicht); Funktion softrepair (mit Standardwerten füllen), dann hardrepair (db löschen und neu erstellen)
