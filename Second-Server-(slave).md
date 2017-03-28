@@ -13,7 +13,7 @@ and set up a basic configuration for your BPI. You should espically pay attentio
 Download and extract the latest version of FreeMind as described in *README.md*.
 <br>Start setup using:
 
-`bash setup_slave.sh`
+`bash setup_slave.sh bananapi`
 
 This will install and setup FreeMind for your slave. At the end of the installation, the script will ask for the IP of your master server. Please enter it and enjoy. Dependencies will be installed while running *setup.sh*. If you want to know more, go to *Dependencies* on this page.
 
