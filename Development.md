@@ -7,7 +7,8 @@
 
 * spacegrabber → bedarf Überarbeitung in libary.py, wenn Speichergröße 0G, dann Hardwaredefekt oder Festplatte leer
 * Integration Speicheranzeige in HTML → via python template oder doch django?
-* dbase.py benötigt dringend eine Überarbeitung
+* dbase.py benötigt dringend eine Überarbeitung -> wird ersetzt durch newdb.py :white_check_mark:
+* fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
 
 ### Was ist gerade wirklich in Entwicklung:
 #### newdb.py
