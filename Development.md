@@ -9,6 +9,9 @@
 * Integration Speicheranzeige in HTML → via python template oder doch django?
 * dbase.py benötigt dringend eine Überarbeitung
 
+### Was ist gerade wirklich in Entwicklung:
+#### newdb.py
+
 ### Was ist gerade in Entwicklung?
 
 * Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘?
