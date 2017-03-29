@@ -21,6 +21,7 @@
 
 * Bei Fehlfunktion oder Festplattenwarnung oder -ausfall E-Mail an Falko
 * Setup – Crontab ANpassung
+* Banana Pi soll anhand der FM DB feststellen, wann ein Update gemacht werden soll. Funktion timediff wichtig!
 
 ### kleines Schmierblatt:
 
