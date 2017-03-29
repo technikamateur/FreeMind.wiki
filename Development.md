@@ -9,6 +9,7 @@
 * Integration Speicheranzeige in HTML → via python template oder doch django?
 * dbase.py benötigt dringend eine Überarbeitung -> wird ersetzt durch newdb.py :white_check_mark:
 * fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
+* Vor Übertragung nach *LF* konvertieren
 
 ### Was ist gerade wirklich in Entwicklung:
 #### newdb.py
