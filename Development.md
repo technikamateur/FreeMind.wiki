@@ -11,7 +11,7 @@
 * fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
 * Vor Übertragung nach *LF* konvertieren
 
-### Was ist gerade wirklich in Entwicklung:
+### Was ist gerade wirklich in Entwicklung?
 #### newdb.py
 
 ### Was ist gerade in Entwicklung?
