@@ -30,6 +30,11 @@
   * 3 = Letztes Freemind update
   * 4 = letztes OS update
   * 5 = Speicherplatz SD und HDD (erst später, zweite get variable)
+* Argumente für updatelog Tabelle in DB, Spalte updatetyp:
+  * 1 = FreeMind master Update
+  * 2 = FreeMind slave Update
+  * 3 = OS master Update
+  * 4 = OS slave Update
 * Klärung, wie oft Backup auf BPI
 * Snapshots mit Snapper doch sinnvoll, bzw. Snapper ungeeignet für Weboberfläche?!
 * Banana Pi: was tun, wenn Server nicht erreichbar ist?
