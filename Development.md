@@ -16,17 +16,17 @@
 
 ### Was ist gerade in Entwicklung?
 
-* Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘?
+* Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘? -> erfolgt via *index.php* auf Server - weiterlaitung an fmmain.py
 * Erkenne, wenn eine Festplatte ersetzt wurde (anhand UUID)
-* Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
 * How to update? Update-Server oder via git?
-* Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell)
+* Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell
 
 ### Zukünftige Funktionen
 
 * Bei Fehlfunktion oder Festplattenwarnung oder -ausfall E-Mail an Falko
 * Setup – Crontab ANpassung
 * Banana Pi soll anhand der FM DB feststellen, wann ein Update gemacht werden soll. Funktion timediff wichtig!
+* Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
 
 ### kleines Schmierblatt:
 
