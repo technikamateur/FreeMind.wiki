@@ -27,6 +27,7 @@
 * Setup – Crontab ANpassung
 * Banana Pi soll anhand der FM DB feststellen, wann ein Update gemacht werden soll. Funktion timediff wichtig!
 * Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
+* Mit *ethtool* die Geschwindigkeit ermitteln, anzeigen und bewerten
 
 ### kleines Schmierblatt:
 
