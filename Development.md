@@ -20,6 +20,7 @@
 * Erkenne, wenn eine Festplatte ersetzt wurde (anhand UUID)
 * How to update? Update-Server oder via git?
 * Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell
+* Errors nach Bestätigung aus Datenbank entfernen
 
 ### Zukünftige Funktionen
 
