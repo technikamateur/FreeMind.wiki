@@ -29,6 +29,7 @@
 * Banana Pi soll anhand der FM DB feststellen, wann ein Update gemacht werden soll. Funktion timediff wichtig!
 * Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
 * Mit *ethtool* die Geschwindigkeit ermitteln, anzeigen und bewerten
+* Samba acl?!
 
 ### kleines Schmierblatt:
 
@@ -50,3 +51,10 @@
 * Ordner Problem
 * Privatordner mit seperater Freigabe
 * Vorlagen Ordner schützen
+* fstab über (Part-)UUID?
+* BtrFS nofail - Funktion?
+* Snapshots mit Snapper
+* Duplikate finden via checksum
+* Thumbs.db und Office-Reste löschen/verhindern
+* e2label/btrfs fi label
+* Handbuch Windows Arbeitsgruppe ändern
