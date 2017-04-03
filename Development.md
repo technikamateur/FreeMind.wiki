@@ -57,4 +57,4 @@
 * Duplikate finden via checksum
 * Thumbs.db und Office-Reste löschen/verhindern
 * e2label/btrfs fi label
-* Handbuch Windows Arbeitsgruppe ändern
+* Handbuch Windows Arbeitsgruppe ändern, Heimnetzwerk - nicht öffentliches Netzwerk
