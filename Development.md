@@ -12,7 +12,14 @@
 * Vor Übertragung nach *LF* konvertieren
 
 ### Was ist gerade wirklich in Entwicklung?
-#### newdb.py
+#### gethdd.sh
+* Es sollte eine globale *disks.conf* im folgenden Format:
+
+| device   | filesystem   | drive-name |
+|----------|--------------|------------|
+| /dev/sda | btrfs        | Backup-HDD |
+
+* *gethdd.sh* wird *diskchecker.sh* und *spacegrabber.sh* ersetzen.
 
 ### Was ist gerade in Entwicklung?
 
