@@ -1,27 +1,27 @@
 ### Was ist fertig (Module)?
 
-* diskchecker - wird ersetzt durch *gethdd.sh*
+* gethdd
 * autorecycle
 
 ### Was ist fertig, aber noch nicht implementiert?
 
 * spacegrabber → bedarf Überarbeitung in libary.py, wenn Speichergröße 0G, dann Hardwaredefekt oder Festplatte leer
-  * spacegrabber wird ersetzt durch *gethdd.sh*
-  * Oben genannte Aufgabe wird libary.py übernehmen
-* Integration Speicheranzeige in HTML → via python template oder doch django?
+  * spacegrabber wird ersetzt durch *gethdd.sh* :white_check_mark:
+  * Oben genannte Aufgabe wird libary.py übernehmen -> doch nicht. Entfällt aufgrund der S.M.A.R.T. Informationen :white_check_mark:
+* Integration Speicheranzeige in HTML → via python template oder doch django? -> vorerst python template :white_check_mark:
 * dbase.py benötigt dringend eine Überarbeitung -> wird ersetzt durch newdb.py :white_check_mark:
 * fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
 * Vor Übertragung nach *LF* konvertieren
 
 ### Was ist gerade wirklich in Entwicklung?
-#### gethdd.sh
-* Es sollte eine globale *disks.conf* im folgenden Format:
+#### python HTML template
+* Es sollte eine globale *disks.conf* im folgenden Format: :white_check_mark:
 
 | device   | filesystem   | drive-name |
 |----------|--------------|------------|
 | /dev/sda | btrfs        | Backup-HDD |
 
-* *gethdd.sh* wird *diskchecker.sh* und *spacegrabber.sh* ersetzen.
+* *gethdd.sh* wird *diskchecker.sh* und *spacegrabber.sh* ersetzen. :white_check_mark:
 
 ### Was ist gerade in Entwicklung?
 
