@@ -44,6 +44,7 @@
 
 ### kleines Schmierblatt:
 
+* **Ein Umstieg auf Python Django wird füre ein flüssiges Webiterface unumgänglich!**
 * Argumente für index.php:
   * 1 = Backup durchgeführt → Später Anzahl geänderte Dateien
   * 2 = Backup durchführen?
