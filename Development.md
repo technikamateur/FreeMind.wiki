@@ -1,11 +1,13 @@
 ### Was ist fertig (Module)?
 
-* diskchecker
+* diskchecker - wird ersetzt durch *gethdd.sh*
 * autorecycle
 
 ### Was ist fertig, aber noch nicht implementiert?
 
 * spacegrabber → bedarf Überarbeitung in libary.py, wenn Speichergröße 0G, dann Hardwaredefekt oder Festplatte leer
+  * spacegrabber wird ersetzt durch *gethdd.sh*
+  * Oben genannte Aufgabe wird libary.py übernehmen
 * Integration Speicheranzeige in HTML → via python template oder doch django?
 * dbase.py benötigt dringend eine Überarbeitung -> wird ersetzt durch newdb.py :white_check_mark:
 * fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
@@ -24,10 +26,12 @@
 ### Was ist gerade in Entwicklung?
 
 * Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘? -> erfolgt via *index.php* auf Server - weiterlaitung an fmmain.py
+  * Lösung: BPI fragt Informationen bei Server ab via php-fpm - Aber was ist, wenn Server offline?
 * Erkenne, wenn eine Festplatte ersetzt wurde (anhand UUID)
 * How to update? Update-Server oder via git?
 * Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell
 * Errors nach Bestätigung aus Datenbank entfernen
+* Erkennen, welche HDD ausgefallen ist
 
 ### Zukünftige Funktionen
 
