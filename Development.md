@@ -31,7 +31,7 @@
 * How to update? Update-Server oder via git?
 * Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell
 * Errors nach Bestätigung aus Datenbank entfernen
-* Erkennen, welche HDD ausgefallen ist
+* Erkennen, welche HDD ausgefallen ist -> UUID abfragen
 
 ### Zukünftige Funktionen
 
