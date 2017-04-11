@@ -5,23 +5,12 @@
 
 ### Was ist fertig, aber noch nicht implementiert?
 
-* spacegrabber → bedarf Überarbeitung in libary.py, wenn Speichergröße 0G, dann Hardwaredefekt oder Festplatte leer
-  * spacegrabber wird ersetzt durch *gethdd.sh* :white_check_mark:
-  * Oben genannte Aufgabe wird libary.py übernehmen -> doch nicht. Entfällt aufgrund der S.M.A.R.T. Informationen :white_check_mark:
-* Integration Speicheranzeige in HTML → via python template oder doch django? -> vorerst python template :white_check_mark:
-* dbase.py benötigt dringend eine Überarbeitung -> wird ersetzt durch newdb.py :white_check_mark:
-* fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle
+* Integration Speicheranzeige in HTML → via python template oder doch django? -> vorerst über eine php Integration, die auf eine seperate sqlite3 Datenbank zugreift.
+* fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle - fmmain.py überhaupt nötig?
 * Vor Übertragung nach *LF* konvertieren -> Fehlgeschlagen. Zerstört Bilder! :x:
 
 ### Was ist gerade wirklich in Entwicklung?
-#### python HTML template
-* Es sollte eine globale *disks.conf* im folgenden Format: :white_check_mark:
-
-| device   | filesystem   | drive-name |
-|----------|--------------|------------|
-| /dev/sda | btrfs        | Backup-HDD |
-
-* *gethdd.sh* wird *diskchecker.sh* und *spacegrabber.sh* ersetzen. :white_check_mark:
+#### HTML-PHP, speziell die Speicheranzeige
 
 ### Was ist gerade in Entwicklung?
 
@@ -32,6 +21,7 @@
 * Autobackup (auf BPI) bedarf einer Anpassung auf php-Modell
 * Errors nach Bestätigung aus Datenbank entfernen
 * Erkennen, welche HDD ausgefallen ist -> UUID abfragen
+- Datenbank für PHP enthält Informationen, wie Farbe des Kreises und wenn ausgefallen eine 0. -> Sprich PHP denkt nicht, sondern zeigt nur an.
 
 ### Zukünftige Funktionen
 
