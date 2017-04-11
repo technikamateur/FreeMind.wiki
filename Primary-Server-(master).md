@@ -1,1 +1,19 @@
-...
+### What works stable:
+nothing
+
+### Dependencies:
+**'setup.sh' will install them automatically**
+- python3
+- sqlite3
+- curl
+- htop
+- rsync
+- smartmontools
+- nginx
+- php-fpm
+- php-sqlite3
+- btrfs-tools
+- and of course samba and samba-common
+
+### What are the current limits:
+- You need exactly 4 Drives
