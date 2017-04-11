@@ -1,7 +1,10 @@
-### Was ist fertig (Module)?
+### Was ist vorerst fertig (Module)?
 
-* gethdd
-* autorecycle
+- gethdd.sh
+- autorecycle.sh
+- newdb.py
+- fmmain.py
+- autobackup.sh
 
 ### Was ist fertig, aber noch nicht implementiert?
 
@@ -22,6 +25,7 @@
 * Errors nach Bestätigung aus Datenbank entfernen
 * Erkennen, welche HDD ausgefallen ist -> UUID abfragen
 - Datenbank für PHP enthält Informationen, wie Farbe des Kreises und wenn ausgefallen eine 0. -> Sprich PHP denkt nicht, sondern zeigt nur an.
+- Update auch über Github, subdomain von TA oder IGF-Onlineserver?
 
 ### Zukünftige Funktionen
 
