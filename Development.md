@@ -18,7 +18,7 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 
 | drive   | name   | percent   | smart         |
 |---------|--------|-----------|---------------|
-| 1       | System | 58        | blue oder red |
+| 1       | System | 58        | green oder orange |
 
 ### Was ist gerade in Entwicklung?
 
@@ -40,6 +40,7 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 * Smart Status aller HDD‘s auslesen und in Webinterface darstellen → wie? Wo?
 * Mit *ethtool* die Geschwindigkeit ermitteln, anzeigen und bewerten
 * Samba acl?!
+* Percentage circles auf blue und rot ändern!
 
 ### kleines Schmierblatt:
 
