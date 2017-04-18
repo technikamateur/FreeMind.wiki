@@ -14,6 +14,11 @@
 
 ### Was ist gerade wirklich in Entwicklung?
 #### HTML-PHP, speziell die Speicheranzeige
+Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (Aktuell nicht der Fall) Struktur:
+
+| drive   | name   | percent   | smart         |
+|---------|--------|-----------|---------------|
+| 1       | System | 58        | blue oder red |
 
 ### Was ist gerade in Entwicklung?
 
