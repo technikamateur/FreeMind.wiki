@@ -19,4 +19,4 @@ nothing
 ### What are the current limits:
 - You need exactly 4 Drives
 - All FreeMind releases are a risk for your data - do a backup before installing!
-- supported filesystems: ext4 and BtrFS, BtrFS RAID 1 - **mdraid not supported!**
+- supported filesystems: **ext4**, **BtrFS** and **BtrFS RAID 1** - mdraid not supported!
