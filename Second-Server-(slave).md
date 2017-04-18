@@ -1,4 +1,4 @@
-I really recommed using a second server at a different location. It makes your Data/Backup more secure. Your second server (if you need one) should be a Banana Pi or a Raspberry Pi. I recommend using a Banana Pi because he has gigabit ethernet and a SATA connector, which makes it easy to connect NAS drives.
+I really recommed using a second server at a different location. It makes your Data/Backup more secure. Your second server (if you need one) should be a Banana Pi or a Raspberry Pi. I recommend using a Banana Pi because he has gigabit ethernet and a SATA connector, which makes it easy to connect SATA drives without any ugly adapters via USB.
 
 ## Installation on certain platforms:
 ### Banana Pi:
