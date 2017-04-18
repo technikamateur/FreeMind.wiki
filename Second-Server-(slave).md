@@ -29,13 +29,13 @@ Raspberry Pi's are **currently not supported**. sorry :(
 This is **currently not supported**. sorry :(
 
 ## Dependencies:
-* python3
-* sqlite3
-* curl
-* htop
+- python3
+- sqlite3
+- curl
+- htop
 - sudo
-* rsync
-* smartmontools
-* samba and samba-common
-* cpufrequtils
+- rsync
+- smartmontools
+- samba and samba-common
+- cpufrequtils
 Dependencies will be installed while running *setup.sh*. This is for information purposes only.
