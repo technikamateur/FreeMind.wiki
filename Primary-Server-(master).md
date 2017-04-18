@@ -7,6 +7,7 @@ nothing
 - sqlite3
 - curl
 - htop
+- sudo
 - rsync
 - smartmontools
 - nginx
