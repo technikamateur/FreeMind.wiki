@@ -33,6 +33,7 @@ This is **currently not supported**. sorry :(
 * sqlite3
 * curl
 * htop
+- sudo
 * rsync
 * smartmontools
 * samba and samba-common
