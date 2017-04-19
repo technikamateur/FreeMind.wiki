@@ -35,6 +35,7 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 
 ### Zukünftige Funktionen
 
+* erkennen, welche Festplatte zu welchem Server gehört - neu Spalte in Tabelle oder so - kommt später rein, um release nicht zu verzögern
 * Bei Fehlfunktion oder Festplattenwarnung oder -ausfall E-Mail an Falko
 * Setup – Crontab ANpassung
 * Banana Pi soll anhand der FM DB feststellen, wann ein Update gemacht werden soll. Funktion timediff wichtig!
