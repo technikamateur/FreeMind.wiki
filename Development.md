@@ -22,6 +22,7 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 
 ### Was ist gerade in Entwicklung?
 
+* /etc/cron.d statt crontab!
 * Daten (Ereignisse, Fehler und Frage, ob Backup überprüfen oder nicht) an Server übertragen → wie? Oder besser überhaupt? Vielleicht greift Weboberfläche direkt darauf zu? Andererseits wäre eine Datenbank mit allen Informationen erstrebenswert. Datenbank mit über Netzwerk ‚teilbar‘? -> erfolgt via *index.php* auf Server - weiterlaitung an fmmain.py
   * Lösung: BPI fragt Informationen bei Server ab via php-fpm - Aber was ist, wenn Server offline?
 * Erkenne, wenn eine Festplatte ersetzt wurde (anhand UUID)
