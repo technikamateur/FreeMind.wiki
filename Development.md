@@ -20,6 +20,8 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 |---------|--------|-----------|---------------|
 | 1       | System | 58        | green oder orange |
 
+- **.big.green** etc stimmt nicht -> siehe Firchow
+
 ### Was ist gerade in Entwicklung?
 
 * /etc/cron.d statt crontab!
@@ -43,6 +45,7 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 * Mit *ethtool* die Geschwindigkeit ermitteln, anzeigen und bewerten
 * Samba acl?!
 * Percentage circles auf blue und rot ändern!
+* border-box für zukünftige Zentrierung der Kreise (manuelles Zentrieren entfällt) - erster Schritt, eine belibige Anzahl von Festplatten im System zu haben
 
 ### kleines Schmierblatt:
 
