@@ -8,6 +8,7 @@
 
 ### Was ist fertig, aber noch nicht implementiert?
 
+* sudoer list wird für rsync verändert!
 * Integration Speicheranzeige in HTML → via python template oder doch django? -> vorerst über eine php Integration, die auf eine seperate sqlite3 Datenbank zugreift.
 * fmmain.py benötigt nach Abschluss von *newdb.py* eine Anpassung der sys.args und der zugehörigen Befehle - fmmain.py überhaupt nötig?
 * Vor Übertragung nach *LF* konvertieren -> Fehlgeschlagen. Zerstört Bilder! :x:
