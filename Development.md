@@ -1,3 +1,4 @@
+# Entwicklung:
 ### Was ist vorerst fertig (Module)?
 
 - gethdd.sh
@@ -76,3 +77,22 @@ Hierzu greift PHP auf eine sqlite3 Datenbank zu, die von python erstellt wird. (
 * Thumbs.db und Office-Reste löschen/verhindern
 * e2label/btrfs fi label
 * Handbuch Windows Arbeitsgruppe ändern, Heimnetzwerk - nicht öffentliches Netzwerk
+
+# Anmerkung aus Tübingen
+
+* Wechsel von gefloateden Elementen zu felx-box (grird)
+* Anpassung der reflex.min: auskommentieren von box-sizing, da das den percentage circle zerstört. --> Dies scheint ein inherit Problem zu sein – nach einer anderen Lösungsmöglichkeit suchen!! Folge: refelx.min ist nicht mehr original. Das muss vermerkt werden.
+* Meinestyles.css nach Praktikum bei nemo überarbeitungsbedürftig. Wird zukünftig ersetzt durch fmstyles.css
+* Aus Kompatibilitätsgründen in Zukunft keine Google Fonts mehr –Verdana sollten ein ähnliches Ergebnis erzielen – keep it simple!
+* Grid Klassen mit Angaben, wie xs usw. versehen um Kompatibilität auf diversen Monitoren zu gewährleisten.
+* Reflex grid in integrated frameworks and projects einfügen. Lizenz?!
+* Favicon in Wurzelverzeichnis verschoben
+* Favicon ist kaputt. Einfach neu generieren in 32x32
+* E-Mail für Benachrichtigung muss in einer Config geändert werden können, allgemein muss die gesamte Funktion erst einmal implementiert werden
+* Index.php muss umbenannt werden. Zwei index Dateien in einem Ordner gehen einfach nicht
+* Bootstrap enthält auch viele zusätzliche Styles u.a. normalize und eine Anpassung der body Schrift - Entfernung ist schwierig, aber ist sie nötig (spätere Versionen)
+* Server.php und bananapi.php werden zu master und slave umbenannt
+* Lösung für das Problem, dass es master und slave gibt – Was, wenn es mehr als einen oder keinen slave gibt?
+* Erstellung eines fertigen Banana Pi Image – mit Bananian 16.04 und allen FreeMind tools. Damit lässt sich der BPI sofort betriebsbereit machen
+* Überlegen, was für eine Massentauglichkeit möglich wäre. Bsp: cron, etc. erst starten, wenn eine Config exisistiert, eine Konfiguration mittels Webinterface zulassen, … - ist aber sehr weit Zukunft
+* Diese Liste nach Priorität sortieren/farbig machen …
