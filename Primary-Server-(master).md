@@ -15,6 +15,7 @@ nothing
 - php-sqlite3
 - btrfs-tools
 - and of course samba and samba-common
+- anacron
 
 ### What are the current limits:
 - You need exactly 4 Drives
