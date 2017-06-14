@@ -41,4 +41,5 @@ This is **currently not supported**. sorry :(
 - smartmontools
 - samba and samba-common
 - cpufrequtils
+- anacron
 Dependencies will be installed while running *setup.sh*. This is for information purposes only.
