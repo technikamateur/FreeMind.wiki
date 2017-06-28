@@ -1,0 +1,8 @@
+1. os-update-done
+2. os-update-failed
+3. fm-update-done
+4. fm-update-failed
+5. backup-done
+6. backup-failed
+7. do-backup (Also die Nachfrage, ob er darf)
+8. hdd-error
