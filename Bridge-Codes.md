@@ -5,4 +5,11 @@
 5. backup-done
 6. backup-failed
 7. do-backup (Also die Nachfrage, ob er darf)
-8. hdd-error
+8. hdd-error\
+
+TOTALER MUELL
+
+| ?action= | &status= | description |
+| -------- | -------- | ----- |
+OS_UPDATE | SUCCESS / FAILED |
+FM_UPDATE | SUCCESS / FAILED |
