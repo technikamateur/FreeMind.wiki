@@ -9,11 +9,6 @@
 |---------|------|---------|-------|
 | Integer | Text | Integer | Text  |
 
-### clients
-| client  | name |
-|---------|------|
-| Integer | Text |
-
 ### status
 | type | value   |
 |------|---------|
