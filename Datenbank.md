@@ -9,11 +9,6 @@
 |---------|------|---------|-------|
 | Integer | Text | Integer | Text  |
 
-### status
-| type | value   |
-|------|---------|
-| Text | Boolean |
-
 ### actionlog
 | client  | variety | content |
 |---------|---------|---------|
