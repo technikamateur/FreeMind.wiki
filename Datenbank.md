@@ -2,7 +2,7 @@
 ## logging
 | timestamp | level   | message |
 |-----------|---------|---------|
-| Real      | Integer | Text    |
+| DateTime (Real)     | Integer | Text    |
 
 ## memory
 | drive   | name | mem     | smart |
