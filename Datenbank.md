@@ -8,3 +8,8 @@
 | drive   | name | mem     | smart |
 |---------|------|---------|-------|
 | Integer | Text | Integer | Text  |
+
+# clients
+| client  | name |
+|---------|------|
+| Integer | Text |
