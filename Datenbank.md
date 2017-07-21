@@ -1,15 +1,15 @@
 # Tabellen
-## logging
+### logging
 | timestamp | level   | message |
 |-----------|---------|---------|
 | DateTime (Real)     | Integer | Text    |
 
-## memory
+### memory
 | drive   | name | mem     | smart |
 |---------|------|---------|-------|
 | Integer | Text | Integer | Text  |
 
-## clients
+### clients
 | client  | name |
 |---------|------|
 | Integer | Text |
