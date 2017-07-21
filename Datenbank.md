@@ -14,7 +14,7 @@
 |---------|------|
 | Integer | Text |
 
-### action
+### status
 | type | value   |
 |------|---------|
 | Text | Boolean |
