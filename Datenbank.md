@@ -13,3 +13,8 @@
 | client  | name |
 |---------|------|
 | Integer | Text |
+
+### action
+| type | value   |
+|------|---------|
+| Text | Boolean |
