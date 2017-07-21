@@ -18,3 +18,8 @@
 | type | value   |
 |------|---------|
 | Text | Boolean |
+
+### actionlog
+| client  | variety | content |
+|---------|---------|---------|
+| Integer | Integer | Text    |
