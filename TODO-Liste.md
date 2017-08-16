@@ -8,4 +8,4 @@
 - automatisches Disk replacement (siehe Issue "HDD Format #20")
 - Webinterface überarbeitung
 - automatisierter Key Austausch
-- Integration von HD-Idel
+- Integration von HD-Idle -> BPI HDD Status!
