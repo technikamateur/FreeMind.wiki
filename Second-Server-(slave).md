@@ -32,8 +32,6 @@ Raspberry Pi's are **currently not supported**. sorry :(
 This is **currently not supported**. sorry :(
 
 ## Dependencies:
-- python3
-- sqlite3
 - curl
 - htop
 - sudo
@@ -42,4 +40,5 @@ This is **currently not supported**. sorry :(
 - samba and samba-common
 - cpufrequtils
 - anacron
+
 Dependencies will be installed while running *setup.sh*. This is for information purposes only.
