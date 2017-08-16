@@ -8,3 +8,4 @@
 - automatisches Disk replacement (siehe Issue "HDD Format #20")
 - Webinterface überarbeitung
 - automatisierter Key Austausch
+- Integration von HD-Idel
